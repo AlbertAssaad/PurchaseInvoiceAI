@@ -1,4 +1,4 @@
 /.alpackages
 /.snapshots
 /.vscode
-/app.json
+*.app
